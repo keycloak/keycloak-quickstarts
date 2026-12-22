@@ -118,5 +118,5 @@ npx playwright install
 References
 --------------------
 
-* [Keycloak JavaScript Adapter](https://www.keycloak.org/docs/latest/securing_apps/#_javascript_adapter)
+* [Keycloak JavaScript Adapter](https://www.keycloak.org/securing-apps/overview)
 * [Keycloak Documentation](https://www.keycloak.org/documentation)
